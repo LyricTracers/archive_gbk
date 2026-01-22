@@ -1,0 +1,16 @@
+name: archive_gbk
+description: A Dart archive library with GBK encoding support for ZIP files.
+version: 4.0.7
+homepage: https://github.com/brendan-duncan/archive
+repository: https://github.com/brendan-duncan/archive
+
+environment:
+  sdk: '>=2.17.0 <4.0.0'
+
+dependencies:
+  enough_convert: ^1.6.0
+  posix: ^6.0.3
+
+dev_dependencies:
+  lints: ^2.0.0
+  test: ^1.24.0
